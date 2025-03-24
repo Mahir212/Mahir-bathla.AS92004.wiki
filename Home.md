@@ -4,4 +4,8 @@ title -  Marvel quiz
 * use strings 
 * if/else
 * questions
-*
+* loops 
+* lists 
+* print lists 
+* loop over list 
+* bolens 
