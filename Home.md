@@ -18,3 +18,10 @@ answer = sam kelly
 2 did peter jackson directed the lord of rings? true or false
 answer = true 
 
+# question 3 
+3 when year did Ka Whawhai Tonua released?
+answer 2024
+
+# question 4
+4 what ka whawhai tonua based on?
+answer war of orakau  
