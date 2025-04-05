@@ -20,8 +20,12 @@ answer = true
 
 # question 3 
 3 when year did Ka Whawhai Tonua released?
-answer 2024
+answer = 2024
 
 # question 4
-4 what ka whawhai tonua based on?
-answer war of orakau  
+4  Which New Zealand filmmaker directed "Thor: Ragnarok" and "What We Do in the Shadows"?Which New Zealand filmmaker directed "Thor: Ragnarok" and "What We Do in the Shadows"?
+answer = Taika waititi
+
+# question 5
+5 Is the rule of the jenny movie action? true or false
+answer = false
