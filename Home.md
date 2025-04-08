@@ -56,7 +56,7 @@ answer = false
 score+= 1
 
 # question 6
-3 Which New Zealand actress won an Academy Award for her role in The Piano (1993)?
+6 Which New Zealand actress won an Academy Award for her role in The Piano (1993)?
 A) Melanie Lynskey
 B) Anna Paquin
 C) Lucy Lawless
@@ -65,3 +65,13 @@ D) Kate Winslet
 answer = Anna Paquin
 
 score += 1 
+# question 7 
+7  Which actor, famous for his roles in Deadpool and The Proposal, was born in New Zealand?
+A) Chris Hemsworth
+B) Ryan Reynolds
+C) Russell Crowe
+D) Hugh Jackman
+
+answer russell crowe 
+
+score += 1
