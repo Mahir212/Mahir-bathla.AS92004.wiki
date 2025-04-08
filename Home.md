@@ -11,21 +11,57 @@ title -  nz actors based quiz
 * bolens 
 # question 1
 1 who directed the Savage movie?
+a. Rob Savage
+b. Jake Ryan
+c. John Tui 
+d. Sam Kelly
 
 answer = sam kelly 
 
+score += 1
+
 # question 2
 2 did peter jackson directed the lord of rings? true or false
-answer = true 
+answer = true
+ 
+score += 1
 
 # question 3 
 3 when year did Ka Whawhai Tonua released?
+a. 2023  
+b. 2020 
+c. 2019 
+d. 2024
+
 answer = 2024
+
+score += 1
 
 # question 4
 4  Which New Zealand filmmaker directed "Thor: Ragnarok" and "What We Do in the Shadows"?Which New Zealand filmmaker directed "Thor: Ragnarok" and "What We Do in the Shadows"?
+a. Peter Jackson  
+b. Taika Waititi 
+c.James Cameron 
+d.Guillermo del Toro
+
 answer = Taika waititi
+
+score += 1
 
 # question 5
 5 Is the rule of the jenny movie action? true or false
+
 answer = false
+
+score+= 1
+
+# question 6
+3 Which New Zealand actress won an Academy Award for her role in The Piano (1993)?
+A) Melanie Lynskey
+B) Anna Paquin
+C) Lucy Lawless
+D) Kate Winslet
+
+answer = Anna Paquin
+
+score += 1 
