@@ -75,3 +75,13 @@ D) Hugh Jackman
 answer russell crowe 
 
 score += 1
+
+# question 8
+Which of the following New Zealand actors starred in the "Lord of the Rings" trilogy as Aragorn?
+a) Sam Neill
+b) Martin Freeman
+c) Viggo Mortensen
+d) Karl Urban
+
+Answer: Viggo Mortensen
+
