@@ -85,3 +85,25 @@ d) Karl Urban
 
 Answer: Viggo Mortensen
 
+
+
+Here is the summary 
+first the computer ask 
+ who directed the Savage movie?
+a. Rob Savage
+b. Jake Ryan
+c. John Tui 
+d. Sam Kelly
+
+the correct answer is sam kelly , if the user says sam kelly it says that's correct and adds one score to their total score. 
+if the user says any name else sam kelly it says " that's incorrect, the correct answer is sam kelly. not adds 1 score in their total score.
+
+
+the 2nd one is true or false 
+did peter jackson directed the lord of rings? true or false
+
+the correct answer is true, if the user inputs true it says that's correct and adds one score to the total score 
+and if the user types false it print "that's incorrect , the coorect answer is true" and does not add a score to total score 
+                                                      
+
+
