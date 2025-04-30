@@ -103,7 +103,13 @@ the 2nd one is true or false
 did peter jackson directed the lord of rings? true or false
 
 the correct answer is true, if the user inputs true it says that's correct and adds one score to the total score 
-and if the user types false it print "that's incorrect , the coorect answer is true" and does not add a score to total score 
+and if the user types false it print "that's incorrect , the correct answer is true" and does not add a score to total score 
                                                       
+the 3rd one is multi choice 
+when year did Ka Whawhai Tonua released?
+a. 2023  
+b. 2020 
+c. 2019 
+d. 2024
 
-
+the correct answer is 2024 if the user puts 2024 the program will say 
